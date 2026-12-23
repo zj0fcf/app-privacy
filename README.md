@@ -4,7 +4,7 @@ Public privacy-policy pages for the app stores, served by GitHub Pages. This rep
 
 | Page | Source of truth |
 | --- | --- |
-| `marelle/index.html` | `docs/privacy/privacy-policy.md` in the private Marelle repo. Change that first, then copy the change here and update "Last updated" |
+| `marelle/index.html`, `marelle/consumer-health-data/index.html` | `docs/legal/*.en.md` in the private Marelle repo. Change those first, then build the pages with release-kit/legal and copy them here |
 | `set-and-plate/index.html` | `release/privacy-policy.html` in the private Set & Plate repo. Update it first, then sync this page and its revision dates. |
 
 Adding an app: make `<app>/index.html` (copy Marelle's), link it from `index.html`.
